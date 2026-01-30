@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">My News Application</string>
+    <string name="fahad">
+    Fahad Salahuddin, known professionally as Fahad Mustafa, is a Pakistani actor, producer, and television host who works in Urdu films and television. He is regarded as one of the highest-paid actor in the country. As a producer he has numerous series that have been well received. Wikipedia
+    Born: June 26, 1983 (age 42 years), Karachi
+    Spouse: Sana Fahad (m. 2005)
+    Children: Moosa Fahad
+    Parents: Salahuddin Tunio
+    Height: 1.83 m
+
+</string>
+    <string name="ahmad">
+    Ahmed Ali Akbar is a Pakistani actor who primarily works in Urdu television. He marked his television debut in 1999 at the age of thirteen in PTV\'s drama Stop Watch. Wikipedia
+    Born: February 7, 1986 (age 39 years),Rawalpindi
+    Spouse: Maham Batool (m. 2025)
+    Parents: Muhammad Ali Akbar
+    Siblings: Abid Ali Akbar
+    Height: 1.73 m
+</string>
+    <string name="hania">
+        Hania Aamir is a Pakistani actress who works in Urdu television and films. She has received several accolades including two Hum Awards and a Lux Style Award. She began her acting career with the comedy films Janaan, Na Maloom Afraad 2 and subsequently began her television career with Phir Wohi Mohabbat. Wikipedia
+Born: February 12, 1997 (age 28 years), Rawalpindi
+Height: 1.65 m
+Education: National University of Computer &amp; Emerging Sciences - FAST City Campus
+Citizenship: Pakistani
+Known for: Film and television work
+    </string>
+    <string name="aliza">
+        Alizeh Shah is a Pakistani actress who appears in Urdu television. She made her acting debut in 2016, with a supporting role Alina in Choti Si Zindagi. In 2018, Her performance as Palwasha in Ishq Tamasha earned her the Hum Award for Best Television Sensation. Wikipedia
+Born: June 9, 2002 (age 23 years), Karachi
+Height: 1.65 m
+Award: Hum Awards
+    </string>
+    <string name="ushna">
+        Ushna Shah is a Pakistani-Canadian film and television actress. Her accolades include a Hum Award and a Pakistan Media Award, and a nomination for Lux Style Award. Wikipedia
+Born: February 12, 1990 (age 35 years), Karachi
+Siblings: Irsa Ghazal, Shah Sharabeel
+Parents: Ismat Tahira
+Education: York University
+Height: 1.65 m
+    </string>
+    <string name="iqra">
+        Iqra Aziz is a Pakistani actress who appears in Urdu television. She made her acting debut in 2016, with a supporting role Alina in Choti Si Zindagi. In 2018, Her performance as Palwasha in Ishq Tamasha earned her the Hum Award for Best Television Sensation. Wikipedia
+Born: June 9, 2002 (age 23 years), Karachi
+Height: 1.65 m
+Award: Hum Awards
+
+    </string>
+</resources>
